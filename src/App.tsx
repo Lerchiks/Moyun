@@ -5,7 +5,7 @@ import { Footer } from "./components/Footer";
 import { Glossary } from "./components/Glossary";
 import { Header } from "./components/Header";
 import { JoinForm, type JoinHandle } from "./components/JoinForm";
-import { Method } from "./components/Method";
+// import { Method } from "./components/Method";
 import { Studio } from "./components/Studio";
 import { Village } from "./components/Village";
 import { DIALECTS } from "./data/dialects";
