@@ -8,7 +8,6 @@ export const SECTIONS = [
   ["village", "n3"],
   ["glossary", "n4"],
   ["join", "n5"],
-  ["method", "n6"],
 ] as const;
 
 const LANGS: [Lang, string, string][] = [

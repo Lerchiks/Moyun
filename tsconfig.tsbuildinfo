@@ -1,1 +1,27 @@
-{"root":["./src/App.tsx","./src/main.tsx","./src/components/Collection.tsx","./src/components/DialectDialog.tsx","./src/components/Footer.tsx","./src/components/Glossary.tsx","./src/components/Header.tsx","./src/components/JoinForm.tsx","./src/components/Method.tsx","./src/components/Studio.tsx","./src/components/Term.tsx","./src/components/Village.tsx","./src/data/dialects.ts","./src/data/glossary.ts","./src/data/i18n.ts","./src/data/types.ts","./src/lib/brush.ts","./src/lib/i18n.tsx","./src/lib/recognize.ts","./src/lib/search.ts","./src/lib/storage.ts"],"version":"5.6.3"}
+{
+  "root": [
+    "./src/app.tsx",
+    "./src/main.tsx",
+    "./src/vite-env.d.ts",
+    "./src/components/collection.tsx",
+    "./src/components/dialectdialog.tsx",
+    "./src/components/footer.tsx",
+    "./src/components/glossary.tsx",
+    "./src/components/header.tsx",
+    "./src/components/joinform.tsx",
+    "./src/components/method.tsx",
+    "./src/components/studio.tsx",
+    "./src/components/term.tsx",
+    "./src/components/village.tsx",
+    "./src/data/dialects.ts",
+    "./src/data/glossary.ts",
+    "./src/data/i18n.ts",
+    "./src/data/types.ts",
+    "./src/lib/brush.ts",
+    "./src/lib/i18n.tsx",
+    "./src/lib/recognize.ts",
+    "./src/lib/search.ts",
+    "./src/lib/storage.ts"
+  ],
+  "version": "5.6.3"
+}
