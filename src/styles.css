@@ -3,9 +3,9 @@
   --bg: light-dark(#e1e5e7, #141312);
   --paper: light-dark(#ffffff, #1d1c1a);
   --ink: light-dark(#04202c, #ece8df);
-  --mute: light-dark(#6d7e8d, #b3ada2);
-  --line: light-dark(#464758, #3a3834);
-  --seal: light-dark(#2f413c, #ff8a70);
+  --mute: light-dark(#8d806d, #b3ada2);
+  --line: light-dark(#5b5c70, #3a3834);
+  --seal: light-dark(#c42b26, #ff8a70);
   --sealbg: light-dark(#f0f5f0, #3a1e18);
   --jade: light-dark(#2f5d50, #8fc7b5);
 }
